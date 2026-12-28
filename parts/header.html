@@ -1,0 +1,24 @@
+<!-- wp:group {"metadata":{"name":"Store header"},"className":"store-header","style":{"spacing":{"padding":{"top":"24px","bottom":"24px"}}},"backgroundColor":"theme-1","layout":{"type":"constrained"}} -->
+<div class="wp-block-group store-header has-theme-1-background-color has-background" style="padding-top:24px;padding-bottom:24px">
+	<!-- wp:group {"align":"wide","className":"store-header__inner","style":{"spacing":{"blockGap":"24px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+	<div class="wp-block-group alignwide store-header__inner">
+		<!-- wp:pattern {"slug":"store-theme/store-logo"} /-->
+
+		<!-- wp:navigation {"ariaLabel":"Main navigation","overlayMenu":"mobile","overlayBackgroundColor":"theme-1","overlayTextColor":"theme-2","className":"store-header__navigation","metadata":{"ignoredHookedBlocks":["woocommerce/customer-account"]},"style":{"spacing":{"blockGap":"24px"}},"layout":{"type":"flex","justifyContent":"center","flexWrap":"nowrap"}} -->
+			<!-- wp:navigation-link {"label":"Women","url":"/product-category/women/","kind":"custom"} /-->
+			<!-- wp:navigation-link {"label":"Men","url":"/product-category/men/","kind":"custom"} /-->
+			<!-- wp:navigation-link {"label":"Kids","url":"/product-category/kids/","kind":"custom"} /-->
+			<!-- wp:navigation-link {"label":"Pre-Owned","url":"#","kind":"custom"} /-->
+			<!-- wp:navigation-link {"label":"Outlet","url":"/outlet/","kind":"custom"} /-->
+		<!-- /wp:navigation -->
+
+		<!-- wp:group {"className":"store-header__actions","style":{"spacing":{"blockGap":"8px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"right"}} -->
+		<div class="wp-block-group store-header__actions">
+			<!-- wp:woocommerce/mini-cart /-->
+			<!-- wp:woocommerce/customer-account {"displayStyle":"icon_only","iconStyle":"line","iconClass":"wc-block-customer-account__account-icon"} /-->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
