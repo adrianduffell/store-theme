@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:wp="http://wordpress.org/export/1.2/">
+  <channel>
+    <title>Demo store product categories</title>
+    <language>en</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+
+    <wp:term>
+      <wp:term_id>1</wp:term_id>
+      <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+      <wp:term_slug>women</wp:term_slug>
+      <wp:term_parent />
+      <wp:term_name>Women</wp:term_name>
+      <wp:term_description />
+      <wp:termmeta>
+        <wp:meta_key>order</wp:meta_key>
+        <wp:meta_value>0</wp:meta_value>
+      </wp:termmeta>
+    </wp:term>
+
+    <wp:term>
+      <wp:term_id>2</wp:term_id>
+      <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+      <wp:term_slug>men</wp:term_slug>
+      <wp:term_parent />
+      <wp:term_name>Men</wp:term_name>
+      <wp:term_description />
+      <wp:termmeta>
+        <wp:meta_key>order</wp:meta_key>
+        <wp:meta_value>1</wp:meta_value>
+      </wp:termmeta>
+    </wp:term>
+
+    <wp:term>
+      <wp:term_id>3</wp:term_id>
+      <wp:term_taxonomy>product_cat</wp:term_taxonomy>
+      <wp:term_slug>kids</wp:term_slug>
+      <wp:term_parent />
+      <wp:term_name>Kids</wp:term_name>
+      <wp:term_description />
+      <wp:termmeta>
+        <wp:meta_key>order</wp:meta_key>
+        <wp:meta_value>2</wp:meta_value>
+      </wp:termmeta>
+    </wp:term>
+  </channel>
+</rss>
