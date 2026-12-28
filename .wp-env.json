@@ -3,8 +3,12 @@
   "port": 9999,
   "plugins": [
     "https://downloads.wordpress.org/plugin/woocommerce.zip",
-    "https://github.com/adrianduffell/outletpro/releases/latest/download/outletpro.zip"
+    "https://github.com/adrianduffell/outletpro/releases/latest/download/outletpro.zip",
+    "https://downloads.wordpress.org/plugin/wordpress-importer.zip"
   ],
   "themes": [".", "https://downloads.wordpress.org/theme/purple.zip"],
-  "testsEnvironment": false
+  "testsEnvironment": false,
+  "lifecycleScripts": {
+    "afterStart": "wp-env run cli wp import wp-content/themes/store-theme/product-categories.xml --authors=skip && wp-env run cli wp wc product import wp-content/themes/store-theme/products.csv --user=admin"
+  }
 }
