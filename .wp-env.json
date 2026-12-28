@@ -5,8 +5,6 @@
     "https://downloads.wordpress.org/plugin/woocommerce.zip",
     "https://github.com/adrianduffell/outletpro/releases/latest/download/outletpro.zip"
   ],
-  "themes": [
-    ".",
-    "https://downloads.wordpress.org/theme/purple.zip"
-  ]
+  "themes": [".", "https://downloads.wordpress.org/theme/purple.zip"],
+  "testsEnvironment": false
 }
