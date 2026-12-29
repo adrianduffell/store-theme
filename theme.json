@@ -32,6 +32,10 @@
       "woocommerce/product-sale-badge": {
         "color": {
           "text": "var:preset|color|theme-2"
+        },
+        "typography": {
+          "fontWeight": "500",
+          "textTransform": "uppercase"
         }
       }
     }
