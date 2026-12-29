@@ -1,4 +1,39 @@
 {
   "$schema": "https://schemas.wp.org/trunk/theme.json",
-  "version": 3
+  "version": 3,
+  "settings": {
+    "color": {
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "palette": [
+        { "color": "#FFFFFF", "name": "Base", "slug": "theme-1" },
+        { "color": "#111111", "name": "Contrast", "slug": "theme-2" },
+        { "color": "#222222", "name": "Primary", "slug": "theme-3" },
+        { "color": "#333333", "name": "Contrast Alt", "slug": "theme-4" },
+        { "color": "#F2F9FF", "name": "Base Alt", "slug": "theme-5" },
+        { "color": "rgba(17, 17, 17, 0.2)", "name": "Border", "slug": "theme-6" },
+        { "color": "#FCFAF5", "name": "Accent", "slug": "theme-7" }
+      ],
+      "duotone": [
+        { "colors": ["#111111", "#FFFFFF"], "name": "Duotone 1", "slug": "duotone-1" },
+        { "colors": ["#111111", "#F2F9FF"], "name": "Duotone 2", "slug": "duotone-2" }
+      ]
+    }
+  },
+  "styles": {
+    "blocks": {
+      "woocommerce/product-button": {
+        "color": {
+          "background": "var:preset|color|theme-3",
+          "text": "var:preset|color|theme-1"
+        }
+      },
+      "woocommerce/product-sale-badge": {
+        "color": {
+          "text": "var:preset|color|theme-2"
+        }
+      }
+    }
+  }
 }
